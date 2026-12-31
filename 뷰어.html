@@ -163,7 +163,7 @@
   .open-filters svg { flex: none; }
   .course-select { display: grid; gap: 8px; }
   .course-select select { width: 100%; height: 36px; font-size: 14px; }
-  @media (min-width: 961px) {
+  @media (min-width: 721px) {
     .layout.collapsed { grid-template-columns: minmax(0, 1fr); }
     .layout.collapsed > .top, .layout.collapsed > main, .layout.collapsed > .foot { padding-right: 32px; }
     .layout.collapsed .open-filters { display: inline-flex; }
@@ -354,7 +354,7 @@
   .empty h2 { margin: 0 0 6px; font-size: 20px; color: var(--ink); }
   .empty p { margin: 0 0 20px; max-width: 46ch; }
 
-  @media (max-width: 960px) {
+  @media (max-width: 720px) {
     .layout > .top { padding: 0 20px; }
     .foot { padding: 4px 20px max(4px, env(safe-area-inset-bottom)); }
     .layout { grid-template-columns: minmax(0, 1fr); }
@@ -1281,7 +1281,7 @@
     });
 
     /* 넓은 화면에서는 필터 사이드바를 접고 펼친다. 상태는 다음에 열 때도 유지한다. */
-    const wide = matchMedia('(min-width: 961px)');
+    const wide = matchMedia('(min-width: 721px)');
     function setCollapsed(value) {
       collapsed = value;
       try { localStorage.setItem('viewer.filtersCollapsed', value ? '1' : '0'); } catch (e) { /* 저장하지 못해도 화면은 바뀐다. */ }
