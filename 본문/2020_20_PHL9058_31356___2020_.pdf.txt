@@ -1,0 +1,33 @@
+[ PHL9058 과학기술윤리학특강 수업계획서 (2020년 가을학기) ]
+★ 수업시간 및 강의실: 매주 월요일, 오후 2시~5시, 인문관 407호
+※ 강의실은 개강 후 학교 결정에 따라 전면적인 대면 수업으로 전환될 것을 대비하여 
+배정된 것으로, 그 전까지 모든 강의는 블랙보드 Collaborate 시스템을 통한 실시간 
+온라인 강의로 이루어짐.
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 면담이 필요한 경우 전자우편을 통해 담당교수와 미리 상의하기 바랍니다.
+★ 수업 소개: 이번 학기 수업은 현대 영미 과학기술윤리학의 중요한 영역인 생명윤리 혹은 
+생물윤리(Bioethics)의 핵심 주제를 포괄적으로 개관한다. 수업은 생물윤리의 핵심 쟁점을 다룬 
+종설논문을 묶은 Kuhse, Helga and Singer, Peter (2009)를 함께 읽는 방식으로 진행된다. 
+수강생들은 발제와 토론에 적극적으로 참여하고 기말에 수업 내용과 연관된 철학적 주제로 
+연구보고서를 제출해야 한다.
+★ 코로나-19 방역조치에 따른 실시간 온라인 수업 관련 특기사항: 수강생들은 원활한 수업 
+진행을 위해 정기적으로 블랙보드 강의실의 수업 관련 공지사항을 확인하고 지정된 폴더
+에 발제 및 기말보고서를 제출하기 바랍니다. 또한 온라인 수업이 기술적 장애 없이 부드
+럽게 진행될 수 있도록 되도록 인터넷 연결이 좋은 곳에서 수업에 참여하기 바랍니다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 참고도서
+- *Kuhse, Helga and Singer, Peter (eds.) 2009, A Companion to Bioethics, 2nd edition,  Oxford: 
+Blackwell Publishing.
+- Kuhse, Helga, Schüklenk, Udo, and Singer, Peter 2016, Bioethics: An Anthology, 2rd edition, 
+Oxford: Wiley Blackwell..
+- Arras, John D., Fenton, Elizabeth, and Kukla, Rebecca 2015, The Routledge Companion to 
+Bioethics, New York: Routledge.
+- Vaughn, Lewis 2017, Bioethics: Principles, Issues, and Cases, 3rd edition, Oxford: Oxford 
+University Press.
+- Steinbock, Bonnie 2007, The Oxford Handbook of Bioethics, Oxford: Oxford University Press..
+★ 수업진행 
+제1주: 수업소개
+제2주 ~ 제7주: 발제 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제15주: 발제 및 토론
+제16주: 종합 토론 (기말 연구보고서 제출)

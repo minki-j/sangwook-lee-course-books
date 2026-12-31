@@ -1,0 +1,1345 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한양대 철학과 이상욱 교수님의 강의에 사용된 책들</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1a2127;
+    --text: #333d45;
+    --muted: #5d6972;
+    --line: #dfe4e7;
+    --line-strong: #b9c2c8;
+    --fill: #f2f5f6;
+    --page: #ffffff;
+    --focus: #1f5fa8;
+    --t-sci: #1f5fa8;
+    --t-mind: #8b3d7b;
+    --t-tech: #1a7559;
+    --t-info: #a3540a;
+    --t-eth: #9b2c4a;
+    --t-pol: #3d5a80;
+    --t-evo: #6b7c2a;
+    --t-psy: #7a4ea3;
+    --t-cls: #4a5560;
+    --t-his: #2a6f8f;
+    --t-env: #2f7d4a;
+    --t-cul: #8a5a2b;
+    --t-lit: #b04a6a;
+    --bar: 48px;
+    --from: 0;
+    --to: 1;
+    --years: 1;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  ::highlight(found) { background-color: #ffe58a; color: #1a2127; }
+
+  [data-tag="과학철학"] { --tag: var(--t-sci); }
+  [data-tag="마음철학"] { --tag: var(--t-mind); }
+  [data-tag="기술"] { --tag: var(--t-tech); }
+  [data-tag="정보철학"] { --tag: var(--t-info); }
+  [data-tag="윤리학"] { --tag: var(--t-eth); }
+  [data-tag="정치·경제·사회"] { --tag: var(--t-pol); }
+  [data-tag="진화와 인간 본성"] { --tag: var(--t-evo); }
+  [data-tag="뇌·심리·행동"] { --tag: var(--t-psy); }
+  [data-tag="철학 고전·인식론"] { --tag: var(--t-cls); }
+  [data-tag="과학사·과학과 사회"] { --tag: var(--t-his); }
+  [data-tag="환경·기후·건강"] { --tag: var(--t-env); }
+  [data-tag="역사·문화·인류학"] { --tag: var(--t-cul); }
+  [data-tag="문학·SF"] { --tag: var(--t-lit); }
+
+  /* 머리글 */
+  .top { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: var(--bar); padding: 0 36px 0 32px; background: var(--page); border-bottom: 1px solid var(--line); }
+  h1 { margin: 0; font-size: 13px; line-height: 1.5; font-weight: 700; color: var(--ink); }
+  h1 button { padding: 0; border: 0; background: none; font: inherit; text-align: left; }
+  h1 button:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* 바닥글. 목록이 길어 끝까지 내려가기 어려우므로 창 아래에 얇게 고정한다. */
+  .foot { position: sticky; bottom: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 4px 16px; min-height: 30px; padding: 4px 36px 4px 32px; background: var(--page); border-top: 1px solid var(--line); font-size: 12px; line-height: 1.5; color: var(--muted); }
+  .foot p { margin: 0; }
+  .foot button { flex: none; padding: 2px 0; border: 0; background: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+  .foot button:hover { text-decoration-color: currentColor; }
+
+  /* 배치 */
+  /* 사이드바는 창 맨 위부터 시작하고, 머리글은 본문 폭만 차지한 채 위에 고정된다. */
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 296px; grid-template-rows: auto 1fr auto; align-items: start; min-height: 100vh; }
+  .layout > .top { grid-column: 1; grid-row: 1; }
+  .layout > main { grid-column: 1; grid-row: 2; padding: 20px 36px 0 32px; }
+  .layout > .filters { grid-column: 2; grid-row: 1 / 4; }
+  .layout > .foot { grid-column: 1; grid-row: 3; }
+
+  /* 필터 */
+  .filters { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 16px 24px 32px; border-left: 1px solid var(--line); scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters:focus { outline: none; }
+  .filters fieldset { margin: 0 0 24px; padding: 0; border: 0; min-width: 0; }
+  .filters legend { padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 700; color: var(--ink); }
+  .hint { margin: 0 0 6px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .opt { display: flex; align-items: center; gap: 9px; min-height: 32px; cursor: pointer; font-size: 14.5px; }
+  .opt input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--ink); cursor: pointer; }
+  .opt .n { margin-left: auto; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dot { flex: none; width: 9px; height: 9px; border-radius: 2px; background: var(--tag); }
+  .min-row { display: flex; align-items: center; gap: 12px; }
+  .min-row input { flex: 1; min-width: 0; height: 28px; margin: 0; accent-color: var(--ink); cursor: pointer; }
+  .min-row output { flex: none; min-width: 62px; text-align: right; font-size: 14px; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .year-range { --thumb: 16px; position: relative; height: 60px; margin-top: 4px; }
+  .hist { display: flex; align-items: flex-end; gap: 2px; height: 48px; border-bottom: 1px solid var(--line-strong); }
+  .hist i { flex: 1; min-height: 2px; background: #d5dce0; cursor: pointer; }
+  .hist i.on { background: #56646e; }
+  .hist i:hover { background: #8a97a0; }
+  .hist i.on:hover { background: var(--ink); }
+  /* 두 손잡이의 가운데가 첫 막대와 마지막 막대의 가운데에 오도록 맞춘다. */
+  .year-range input {
+    position: absolute; top: calc(48px - var(--thumb) / 2); margin: 0;
+    left: calc(100% / var(--years) / 2 - var(--thumb) / 2);
+    width: calc(100% - 100% / var(--years) + var(--thumb));
+    height: var(--thumb); background: none; pointer-events: none;
+    -webkit-appearance: none; appearance: none;
+  }
+  .year-range input::-webkit-slider-runnable-track { height: var(--thumb); background: none; }
+  .year-range input::-moz-range-track { background: none; }
+  .year-range input::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: var(--thumb); height: var(--thumb);
+    border: 2px solid var(--ink); border-radius: 50%; background: #fff; cursor: grab; pointer-events: auto;
+  }
+  .year-range input::-moz-range-thumb {
+    width: var(--thumb); height: var(--thumb); box-sizing: border-box;
+    border: 2px solid var(--ink); border-radius: 50%; background: #fff; cursor: grab; pointer-events: auto;
+  }
+  .year-range input:focus-visible { outline: none; }
+  .year-range input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--focus); }
+  .year-range input:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--focus); }
+  .year-out { display: flex; justify-content: space-between; align-items: baseline; margin: 2px 0 0; font-size: 14px; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .year-out small { font-size: 12.5px; color: var(--muted); }
+  select, .search input {
+    height: 40px;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    background-color: #fff;
+    color: var(--ink);
+  }
+  select {
+    appearance: none;
+    padding: 0 30px 0 12px;
+    font-size: 14.5px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%235d6972' stroke-width='1.5'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+  }
+  select:hover, .search input:hover { border-color: var(--muted); }
+  .sheet-foot { display: none; }
+  .side-top { margin: 0 0 20px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+  .controls { display: grid; gap: 8px; }
+  .side-top .search input { height: 38px; padding: 0 12px; font-size: 14.5px; }
+  .side-top .sort select { width: 100%; height: 38px; }
+  .side-top .views button { flex: 1; padding: 0 8px; }
+  .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line-strong); border-radius: 6px; background: #fff; color: var(--ink); }
+  .icon-btn:hover { border-color: var(--ink); }
+  /* 펼치기 버튼은 테두리가 없다. 아이콘 끝이 본문 끝에 맞도록 여백만큼 밀어낸다. */
+  #openFilters { margin-right: -10px; border: 0; background: none; }
+  #openFilters:hover { background: var(--fill); }
+  /* 접기 버튼은 사이드바 왼쪽 선의 가운데에 걸친다. 사이드바 안에 두면 스크롤 영역에 잘리므로 바깥에 둔다. */
+  .edge-btn { position: sticky; top: calc(50vh - 14px); z-index: 4; grid-column: 2; grid-row: 1 / 4; justify-self: start; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin-left: -14px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--page); color: var(--ink); }
+  .edge-btn:hover { border-color: var(--ink); }
+  .edge-btn:focus-visible { border-radius: 50%; }
+  .open-filters svg { flex: none; }
+  .course-select { display: grid; gap: 8px; }
+  .course-select select { width: 100%; height: 36px; font-size: 14px; }
+  @media (min-width: 961px) {
+    .layout.collapsed { grid-template-columns: minmax(0, 1fr); }
+    .layout.collapsed > .top, .layout.collapsed > main, .layout.collapsed > .foot { padding-right: 32px; }
+    .layout.collapsed .open-filters { display: inline-flex; }
+    .layout.collapsed .filters, .layout.collapsed .edge-btn { display: none; }
+
+  }
+
+  /* 도구 막대 */
+  .search { flex: 1; min-width: 0; }
+  .search input { width: 100%; padding: 0 14px; font-size: 15px; }
+  .search input::placeholder { color: var(--muted); opacity: 1; }
+  .views { display: flex; flex: none; padding: 3px; border-radius: 7px; background: var(--fill); }
+  .views button { height: 34px; padding: 0 14px; border: 0; border-radius: 5px; background: none; font-size: 14.5px; color: var(--muted); white-space: nowrap; }
+  .views button:hover { color: var(--ink); }
+  .views button[aria-pressed="true"] { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 0 0 1px var(--line-strong); }
+  .btn { height: 40px; padding: 0 16px; border: 1px solid var(--line-strong); border-radius: 6px; background: #fff; color: var(--ink); font-size: 14.5px; white-space: nowrap; }
+  .open-filters { display: none; flex: none; }
+  .btn:hover { border-color: var(--ink); }
+
+  .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 20px; }
+  .status:not(:has(.cond)) { display: none; }
+  .cond { display: inline-flex; align-items: center; gap: 7px; min-height: 30px; padding: 2px 10px; border: 0; border-radius: 5px; background: var(--fill); font-size: 13.5px; color: var(--ink); text-align: left; }
+  .cond:hover { background: #e3e9ec; }
+  .cond svg { flex: none; }
+  .link { padding: 4px 2px; border: 0; background: none; font-size: 13.5px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+  .link:hover { text-decoration-color: currentColor; }
+
+  /* 공통 책 요소 */
+  .cover { position: relative; display: flex; align-items: flex-start; }
+  .cover img { display: block; max-width: 100%; max-height: 100%; outline: 1px solid rgb(26 33 39 / .14); outline-offset: -1px; }
+  .cover .none { width: 100%; height: 100%; padding: 9px; overflow: hidden; background: var(--fill); box-shadow: inset 0 0 0 1px var(--line); font-size: 12px; line-height: 1.4; color: var(--muted); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 0 2px; border: 0; background: none; font-size: 13.5px; color: var(--tag); white-space: nowrap; }
+  .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+  .tag:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .unknown { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid var(--line-strong); border-radius: 4px; font-size: 12px; font-weight: 500; line-height: 18px; color: var(--muted); vertical-align: 2px; white-space: nowrap; }
+  .strip { position: relative; display: block; height: 12px; background: var(--fill); }
+  .ranged .strip::before {
+    content: ""; position: absolute; top: 0; bottom: 0; background: #d3dce1;
+    left: calc(var(--from) / var(--years) * 100%);
+    width: calc((var(--to) - var(--from)) / var(--years) * 100%);
+  }
+  .strip svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .strip path { fill: var(--tag); }
+
+  .courses { margin: 0; padding: 0; list-style: none; }
+  .courses li + li { margin-top: 8px; }
+  .course-toggle { margin-top: -6px; }
+  .course-toggle .link { display: block; margin: 0 auto; padding: 4px 0; color: var(--muted); text-decoration: none; }
+  .course-toggle .link:hover { color: var(--ink); }
+  .course-toggle .link[aria-expanded="true"] { padding: 4px 16px; }
+  .course-toggle svg { display: inline-block; vertical-align: middle; }
+  .course-toggle .courses { margin-top: 8px; }
+  .courses .name { font-size: 14px; font-weight: 600; color: var(--ink); }
+  .courses .code, .courses .renamed { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+  .courses .terms { display: block; font-size: 13.5px; line-height: 1.55; color: var(--text); font-variant-numeric: tabular-nums; }
+  .courses .terms em { margin-right: 6px; font-style: normal; color: var(--muted); }
+  .courses .terms span { white-space: nowrap; }
+  .note { margin: 0; padding-left: 10px; border-left: 2px solid var(--line-strong); font-size: 13px; line-height: 1.55; color: var(--muted); }
+
+  /* 카드 */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 326px), 1fr)); gap: 0 30px; margin: -16px -3px 0; padding-bottom: 80px; }
+  .card { display: flex; flex-direction: column; gap: 14px; position: relative; padding: 23px 3px 32px; content-visibility: auto; contain-intrinsic-size: auto 420px; }
+  .card-head { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 18px; }
+  .card .cover { height: 148px; }
+  .card h2 { margin: -3px 0 0; font-size: 17.5px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+  .card .en { margin: 2px 0 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+  .card .by { margin: 7px 0 0; font-size: 14px; line-height: 1.5; }
+  .card .pub { color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 6px; }
+  .usage p { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 5px; font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .usage b { font-size: 17px; color: var(--ink); }
+  .summary { margin: 0; font-size: 14.5px; line-height: 1.7; }
+  a.cover { color: inherit; text-decoration: none; }
+  a.cover::after {
+    content: "알라딘 ↗"; position: absolute; left: 4px; top: 4px; padding: 1px 6px; border-radius: 3px;
+    background: rgb(26 33 39 / .82); color: #fff; font-size: 11.5px; line-height: 18px; opacity: 0;
+  }
+  a.cover:hover::after, a.cover:focus-visible::after { opacity: 1; }
+  a.cover:hover img { filter: brightness(.94); }
+  td a.cover::after { display: none; }
+
+  .level { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 0 2px; border: 0; background: none; font-size: 13.5px; color: var(--ink); white-space: nowrap; }
+  .level:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .meter { display: inline-flex; gap: 2px; }
+  .meter i { width: 5px; height: 10px; border-radius: 1px; background: var(--line-strong); }
+  .meter i.on { background: var(--ink); }
+
+  /* 표 */
+  .table-box { container-type: inline-size; padding-bottom: 80px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 14px; line-height: 1.45; }
+  th { position: sticky; top: var(--bar); z-index: 2; padding: 0 12px 0 0; height: 38px; background: var(--page); border-bottom: 1px solid var(--line-strong); text-align: left; font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  th button { height: 36px; padding: 0; border: 0; background: none; font-weight: 600; }
+  th button:hover, th[aria-sort] button { color: var(--ink); }
+  th[aria-sort] button::after { content: " ↓"; }
+  th[aria-sort="ascending"] button::after { content: " ↑"; }
+  td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr.open > td { border-bottom-color: transparent; }
+  .c-cover { width: 46px; } .c-by { width: 19%; } .c-count { width: 62px; } .c-tags { width: 148px; }
+  .c-when { width: 148px; } .c-course { width: 19%; } .c-level { width: 78px; }
+  td .cover { width: 32px; height: 46px; align-items: center; }
+  td .cover .none { padding: 0; }
+  .row-title { position: relative; padding: 0 0 0 18px; border: 0; background: none; text-align: left; font-weight: 600; font-size: 14.5px; line-height: 1.4; color: var(--ink); }
+  .row-title::before { content: ""; position: absolute; left: 1px; top: 7px; width: 6px; height: 6px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); }
+  .row-title[aria-expanded="true"]::before { transform: rotate(45deg); top: 5px; }
+  .row-title:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+  .row-title ~ small { padding-left: 18px; }
+  td small { display: block; font-size: 12.5px; color: var(--muted); }
+  td.num { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  td .tag { min-height: 22px; font-size: 13px; }
+  td .strip { height: 10px; margin-bottom: 3px; }
+  td.course { font-size: 13.5px; }
+  .detail > td { padding: 4px 0 24px 64px; }
+  .detail-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px 40px; }
+  .detail-in > div { display: grid; gap: 12px; align-content: start; }
+  .detail-in .pub { margin: 0; font-size: 13.5px; color: var(--muted); }
+  @container (max-width: 980px) { .c-course, td.course { display: none; } .c-by { width: 24%; } }
+  @container (max-width: 900px) { .c-when, td.when { display: none; } }
+  @container (max-width: 720px) { .detail-in { grid-template-columns: minmax(0, 1fr); } }
+  @container (max-width: 480px) { .c-level, td.levelcell { display: none; } }
+  @container (max-width: 560px) { .c-tags, td.tagcell { display: none; } .c-by { width: 30%; } .c-count { width: 46px; } .detail > td { padding-left: 0; } }
+
+  /* 강좌 */
+  .course-link { padding: 0; border: 0; background: none; text-align: left; }
+  .course-link:hover .name { text-decoration: underline; text-underline-offset: 3px; }
+  .course-list { margin-top: -20px; padding-bottom: 80px; }
+  .term-group { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 28px; padding: 24px 0; }
+  .term-label { position: sticky; top: calc(var(--bar) + 6px); align-self: start; margin: 0; font-size: 17px; line-height: 1.3; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .term-label small { display: block; margin-top: 2px; font-size: 14px; font-weight: 400; color: var(--muted); }
+  .course-row + .course-row { margin-top: 22px; }
+  .course-row h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0; font-size: 16.5px; line-height: 1.4; color: var(--ink); }
+  .code { font-size: 13px; font-weight: 400; color: var(--muted); }
+  .badge { padding: 0 6px; border: 1px solid var(--line-strong); border-radius: 4px; font-size: 12px; font-weight: 500; line-height: 18px; color: var(--muted); }
+  .course-row .meta { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+  .course-row .desc, .cb-desc { margin: 6px 0 0; max-width: 76ch; font-size: 14.5px; line-height: 1.65; }
+  .topic { margin: 6px 0 0; max-width: 76ch; font-size: 14px; line-height: 1.6; color: var(--ink); }
+  .topic .lbl { margin-right: 6px; font-size: 12.5px; color: var(--muted); }
+  .course-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-top: 10px; }
+  .chip-btn { display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 16px; background: var(--ink); color: #fff; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+  .chip-btn:hover { background: #33404a; }
+  .muted { font-size: 13.5px; color: var(--muted); }
+  a.link { display: inline-block; }
+
+  .course-banner { margin: 0 0 18px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 8px; background: #f8fafb; }
+  .cb-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px 20px; }
+  .cb-kicker { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .course-banner h2 { margin: 2px 0 0; font-size: 19px; line-height: 1.35; color: var(--ink); }
+  .cb-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cb-actions .btn { height: 36px; padding: 0 14px; font-size: 14px; }
+  .term-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .term-chip { height: 30px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 15px; background: #fff; font-size: 13px; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .term-chip small { margin-left: 4px; font-size: 12px; color: var(--muted); }
+  .term-chip:hover { border-color: var(--ink); }
+  .term-chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
+  .term-chip[aria-pressed="true"] small { color: #c9d1d6; }
+
+  /* 강의계획서 창 */
+  .syllabus { width: min(880px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 48px); padding: 0; border: 0; border-radius: 10px; background: var(--page); color: var(--text); box-shadow: 0 24px 64px rgb(10 16 20 / .28); }
+  .syllabus[open] { display: flex; flex-direction: column; }
+  .syllabus::backdrop { background: rgb(20 26 31 / .5); }
+  .syl-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 22px 28px 16px; border-bottom: 1px solid var(--line); }
+  .syl-head h2 { margin: 3px 0 0; font-size: 22px; line-height: 1.3; color: var(--ink); }
+  .syl-head .en { margin: 2px 0 0; font-size: 13.5px; color: var(--muted); }
+  .syl-body { min-height: 0; overflow-y: auto; padding: 18px 28px 32px; overscroll-behavior: contain; }
+  .syl-body h3 { margin: 26px 0 10px; font-size: 15.5px; color: var(--ink); }
+  .syl-meta { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; margin: 16px 0 0; font-size: 14px; }
+  .syl-meta dt { color: var(--muted); }
+  .syl-meta dd { margin: 0; }
+  .syl-text { margin: 0; padding: 16px 18px; border-radius: 6px; background: var(--fill); font: inherit; font-size: 14px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .syl-file { margin: 0 0 6px; font-size: 12.5px; color: var(--muted); }
+  .syl-body details { margin-top: 26px; }
+  .syl-body summary { cursor: pointer; font-size: 15.5px; font-weight: 700; color: var(--ink); }
+  .syl-body summary + * { margin-top: 12px; }
+  .syl-field { margin: 14px 0 0; }
+  .syl-field b { display: block; margin-bottom: 3px; font-size: 13px; color: var(--muted); font-weight: 600; }
+  .syl-field p { margin: 0; font-size: 14px; line-height: 1.7; white-space: pre-line; }
+  .syl-weeks { margin: 0; padding-left: 0; list-style: none; font-size: 14px; line-height: 1.7; }
+  .syl-weeks span { display: inline-block; min-width: 46px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  /* 만든이 창 */
+  .about { width: min(480px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 26px 28px 24px; border: 0; border-radius: 10px; background: var(--page); color: var(--text); box-shadow: 0 24px 64px rgb(10 16 20 / .28); }
+  .about::backdrop { background: rgb(20 26 31 / .5); }
+  .about h2 { margin: 0 0 10px; font-size: 18px; line-height: 1.4; color: var(--ink); }
+  .about p { margin: 0 0 12px; line-height: 1.7; }
+  .about a { color: var(--ink); text-underline-offset: 3px; }
+  .about .btn { display: block; margin: 20px 0 0 auto; }
+
+  .empty { padding: 72px 0 120px; }
+  .empty h2 { margin: 0 0 6px; font-size: 20px; color: var(--ink); }
+  .empty p { margin: 0 0 20px; max-width: 46ch; }
+
+  @media (max-width: 960px) {
+    .layout > .top { padding: 0 20px; }
+    .foot { padding: 4px 20px max(4px, env(safe-area-inset-bottom)); }
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .layout > main { padding: 20px 20px 0; }
+    .open-filters { display: inline-flex; }
+    .layout > .filters { grid-column: 1; }
+    .edge-btn { display: none; }
+    .side-top .search input { height: 44px; font-size: 16px; }
+    .side-top .sort select { height: 44px; font-size: 16px; }
+    .filters { display: none; }
+    .filters.is-open {
+      height: auto; border: 0;
+      display: block; position: fixed; inset: 0; z-index: 10; max-height: none; margin: 0;
+      padding: 16px 20px 0; background: var(--page); overscroll-behavior: contain;
+    }
+    .sheet-foot { display: block; position: sticky; bottom: 0; padding: 12px 0 max(16px, env(safe-area-inset-bottom)); background: var(--page); }
+    .sheet-foot .btn { width: 100%; height: 46px; border-color: var(--ink); background: var(--ink); color: #fff; font-weight: 600; }
+    .opt { min-height: 42px; font-size: 16px; }
+    .year-range { --thumb: 24px; height: 64px; }
+    .year-range, .year-out, .min-row { max-width: 420px; }
+    .tag { min-height: 32px; }
+  }
+  @media (max-width: 620px) {
+
+    th { position: static; }
+    .term-group { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .term-label { position: static; }
+    .term-label small { display: inline; margin-left: 6px; }
+    .syl-head, .syl-body { padding-left: 18px; padding-right: 18px; }
+    .syllabus { width: calc(100vw - 16px); max-height: calc(100vh - 16px); }
+  }
+</style>
+</head>
+<body>
+
+<div class="layout" id="layout">
+  <header class="top" id="top">
+    <h1><button type="button" id="home" title="처음 화면으로">한양대 철학과 이상욱 교수님의 강의에 사용된 책들</button></h1>
+    <button type="button" class="icon-btn open-filters" id="openFilters" aria-controls="filters" title="필터 펼치기">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="1.5"/><path d="M10.25 2.75v10.5M7 6 5 8l2 2"/></svg>
+      <span class="vh" id="openFiltersLabel">필터 펼치기</span>
+    </button>
+  </header>
+
+  <button type="button" class="edge-btn" id="collapseFilters" aria-controls="filters" aria-expanded="true" title="필터 접기">
+    <svg width="8" height="12" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5"/></svg>
+    <span class="vh">필터 접기</span>
+  </button>
+
+  <aside class="filters" id="filters" aria-label="필터" tabindex="-1">
+    <div class="side-top">
+      <div class="controls" id="controls">
+      <div class="search">
+        <input type="search" id="q" placeholder="제목, 저자, 소개, 강의명 검색" aria-label="도서 검색" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="sort" id="courseOrderWrap" hidden>
+        <select id="courseOrder" aria-label="강좌 순서">
+          <option value="desc">최근 순</option>
+          <option value="asc">오래된 순</option>
+        </select>
+      </div>
+      <div class="sort" id="sortWrap">
+        <select id="sort" aria-label="정렬">
+          <option value="count-desc">횟수 많은 순</option>
+          <option value="count-asc">횟수 적은 순</option>
+          <option value="title">제목</option>
+          <option value="author">저자</option>
+          <option value="latest">최근 지정 학기</option>
+          <option value="level-asc">쉬운 책부터</option>
+          <option value="level-desc">어려운 책부터</option>
+        </select>
+      </div>
+      <div class="views" role="group" aria-label="보기 방식">
+        <button type="button" data-view="grid">카드</button>
+        <button type="button" data-view="table">표</button>
+        <button type="button" data-view="courses">강좌</button>
+      </div>
+      </div>
+    </div>
+
+    <fieldset>
+      <legend>분류</legend>
+      <div id="tags"></div>
+    </fieldset>
+
+    <fieldset id="levelField">
+      <legend>난이도</legend>
+      <div id="levels"></div>
+    </fieldset>
+
+    <fieldset id="courseField">
+      <legend>강좌</legend>
+      <p class="hint">과목을 고르면 그 과목에서 지정한 책만 봅니다.</p>
+      <div class="course-select">
+        <select id="courseSel" aria-label="과목"></select>
+        <select id="termSel" aria-label="학기" hidden></select>
+      </div>
+      <button type="button" class="link" id="toCourses">강좌 목록과 강의계획서 보기</button>
+    </fieldset>
+
+    <fieldset>
+      <legend>지정 횟수</legend>
+      <div class="min-row">
+        <input type="range" id="min" min="1" step="1" value="1" aria-label="최소 지정 횟수">
+        <output id="minOut" for="min"></output>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>지정 연도</legend>
+      <p class="hint">손잡이를 끌거나 막대를 눌러 연도를 고릅니다.</p>
+      <div class="year-range">
+        <div class="hist" id="hist" aria-hidden="true"></div>
+        <input type="range" id="from" step="1" aria-label="시작 연도">
+        <input type="range" id="to" step="1" aria-label="끝 연도">
+      </div>
+      <p class="year-out"><output id="yearOut" for="from to"></output><small id="yearHint"></small></p>
+    </fieldset>
+
+    <div class="sheet-foot"><button type="button" class="btn" id="closeBottom">확인</button></div>
+  </aside>
+
+  <main id="main">
+    <section class="course-banner" id="courseBanner" aria-label="선택한 강좌" hidden></section>
+
+    <div class="status" id="status">
+      <span id="conds" style="display:contents"></span>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="table-box" id="tableBox" hidden>
+      <table>
+        <caption class="vh">지정 도서 목록</caption>
+        <thead>
+          <tr>
+            <th class="c-cover" scope="col"><span class="vh">표지</span></th>
+            <th scope="col" data-sort="title"><button type="button">제목</button></th>
+            <th class="c-by" scope="col" data-sort="author"><button type="button">저자, 역자</button></th>
+            <th class="c-count" scope="col" data-sort="count"><button type="button">횟수</button></th>
+            <th class="c-level" scope="col" data-sort="level"><button type="button">난이도</button></th>
+            <th class="c-tags" scope="col">분류</th>
+            <th class="c-when" scope="col" data-sort="latest"><button type="button">최근 지정</button></th>
+            <th class="c-course" scope="col">강의</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <div class="course-list" id="courseList" hidden></div>
+
+    <div class="empty" id="empty" hidden>
+      <h2 id="emptyTitle">조건에 맞는 책이 없습니다</h2>
+      <p id="emptyText">위에 표시된 조건을 하나씩 지우거나 한 번에 모두 지워 보세요.</p>
+      <button type="button" class="btn" id="emptyReset">조건 모두 지우기</button>
+    </div>
+  </main>
+
+  <footer class="foot" id="foot">
+    <p>이 자료는 인터넷의 공개된 자료를 수집해 만들었으며, 문제가 있을 시 바로 내리겠습니다.</p>
+    <button type="button" id="aboutOpen" aria-haspopup="dialog">이 웹사이트를 만든이</button>
+  </footer>
+</div>
+
+<dialog class="about" id="about" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">만든이 정민기</h2>
+  <p>한양대학교에서 물리학과 철학을 공부했고, 이상욱 교수님의 수업을 실제로 수강했던 학생입니다.</p>
+  <p>지금은 인공지능과 함께 주도적인 생각을 할 수 있는 애플리케이션 <a href="https://woomool.ai" target="_blank" rel="noopener">우물</a>을 만들고 있습니다.</p>
+  <p>이 사이트의 강의계획서와 도서 정보는 인터넷에 공개된 자료를 모은 것입니다. 문제가 있다면 <a href="mailto:qmsoqm2@gmail.com">qmsoqm2@gmail.com</a>으로 알려 주세요. 바로 내리겠습니다.</p>
+  <button type="button" class="btn" id="aboutClose" autofocus>닫기</button>
+</dialog>
+
+<dialog class="syllabus" id="syllabus" aria-labelledby="sylTitle">
+  <div class="syl-head">
+    <div>
+      <p class="cb-kicker" id="sylKicker"></p>
+      <h2 id="sylTitle"></h2>
+      <p class="en" id="sylEn"></p>
+    </div>
+    <button type="button" class="btn" id="sylClose">닫기</button>
+  </div>
+  <div class="syl-body" id="sylBody"></div>
+</dialog>
+
+<script src="catalog-data.js"></script>
+<script src="courses-data.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  const TAGS = ['과학철학', '마음철학', '기술', '정보철학', '윤리학', '정치·경제·사회', '진화와 인간 본성', '뇌·심리·행동', '철학 고전·인식론', '과학사·과학과 사회', '환경·기후·건강', '역사·문화·인류학', '문학·SF'];
+  const ROLES = ['주교재', '참고', '읽을거리', 'unknown'];
+  const LEVELS = ['입문', '중급', '상급'];
+  const $ = id => document.getElementById(id);
+  const num = n => n.toLocaleString('ko-KR');
+  const collator = new Intl.Collator('ko', { numeric: true, ignorePunctuation: true });
+
+  /* 문자열은 모두 텍스트 노드로 넣으므로 카탈로그 내용이 HTML로 해석되지 않는다. */
+  function el(tag, attrs, ...kids) {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v === false || v == null) continue;
+      if (k === 'class') node.className = v;
+      else if (k === 'onclick') node.addEventListener('click', v);
+      else node.setAttribute(k, v === true ? '' : v);
+    }
+    node.append(...kids.filter(k => k != null && k !== false));
+    return node;
+  }
+
+  const fill = (node, ...kids) => node.replaceChildren(...kids.filter(k => k != null && k !== false && k !== '' && k !== 0));
+
+  const lower = s => String(s || '').normalize('NFC').toLowerCase();
+  const squeeze = s => lower(s).replace(/\s+/g, '');
+  const termText = a => `${a.year}-${a.term}`;
+  const termLong = a => `${a.year}년 ${a.term}학기`;
+  const offeringKey = a => `${a.year}-${a.term}-${a.course_code}-${a.suup}`;
+
+  function start(catalog) {
+    /* ---------- 데이터 준비 ---------- */
+    const books = catalog.map(raw => {
+      const apps = [...raw.appearances].sort((a, b) => a.year - b.year || Number(a.term) - Number(b.term));
+      const last = apps[apps.length - 1];
+      const groups = new Map();
+      for (const a of apps) {
+        const key = a.course_name + '|' + a.course_code;
+        if (!groups.has(key)) groups.set(key, { name: a.course_name, code: a.course_code, apps: [] });
+        groups.get(key).apps.push(a);
+      }
+      return {
+        ...raw,
+        apps,
+        last,
+        latest: last ? last.year * 10 + Number(last.term) : 0,
+        orderedTags: [raw.primary_tag, ...raw.tags.filter(t => t !== raw.primary_tag)],
+        courses: [...groups.values()].sort((a, b) => b.apps.length - a.apps.length),
+        offerings: new Set(apps.map(offeringKey)),
+        codes: new Set(apps.map(a => a.course_code)),
+        hay: [raw.title, raw.title_en, raw.author, raw.translator, raw.summary, ...new Set(apps.map(a => a.course_name))]
+          .map(squeeze).join('\n')
+      };
+    });
+
+    /* ---------- 강좌 준비 ---------- */
+    /* 강좌 하나는 한 학기의 한 분반이다. 같은 학수번호의 강좌를 한 과목으로 묶는다. */
+    const COURSES = (Array.isArray(window.COURSES) ? window.COURSES : []).slice()
+      .sort((a, b) => a.year - b.year || a.term - b.term || a.code.localeCompare(b.code) || a.suup.localeCompare(b.suup));
+    const courseById = new Map(COURSES.map(c => [c.id, c]));
+    const offeringBooks = new Map();
+    for (const b of books) {
+      for (const id of b.offerings) {
+        if (!offeringBooks.has(id)) offeringBooks.set(id, []);
+        offeringBooks.get(id).push(b);
+      }
+    }
+    const booksOf = c => offeringBooks.get(c.id) || [];
+    const subjects = new Map();
+    for (const c of COURSES) {
+      if (!subjects.has(c.code)) subjects.set(c.code, { code: c.code, names: [], offerings: [] });
+      const s = subjects.get(c.code);
+      s.offerings.push(c);
+      if (!s.names.some(n => squeeze(n) === squeeze(c.name))) s.names.push(c.name);
+      c.hay = [c.name, c.name_en, c.code, c.description, c.topic, c.renamed].map(squeeze).join('\n');
+    }
+    for (const s of subjects.values()) {
+      s.first = s.offerings[0];
+      s.last = s.offerings[s.offerings.length - 1];
+      s.name = s.last.name;
+    }
+    const yearSpan = s => s.first.year === s.last.year ? `${s.first.year}` : `${s.first.year}–${s.last.year}`;
+
+    const allApps = books.flatMap(b => b.apps);
+    const YEAR0 = Math.min(...allApps.map(a => a.year));
+    const YEAR1 = Math.max(...allApps.map(a => a.year));
+    const YEARS = YEAR1 - YEAR0 + 1;
+    const MAX_COUNT = Math.max(...books.map(b => b.count));
+
+    const initial = () => ({
+      q: '', tags: new Set(), min: 1, from: YEAR0, to: YEAR1,
+      levels: new Set(), courseCode: '', courseId: ''
+    });
+    let f = initial();
+    let sort = 'count-desc';
+    let view = 'grid';
+    let bookView = 'grid';
+    let courseOrder = 'desc';
+    let collapsed = false;
+    try { collapsed = localStorage.getItem('viewer.filtersCollapsed') === '1'; } catch (e) { /* 저장소를 쓸 수 없으면 펼친 채로 시작한다. */ }
+
+    /* ---------- 검색, 필터, 정렬 ---------- */
+    /* 띄어쓰기를 무시한 구절이 어딘가에 있으면 구절로 찾고, 없으면 낱말이 모두 들어 있는 책을 찾는다. */
+    function parseQuery(q) {
+      const words = lower(q).trim().split(/\s+/).filter(Boolean);
+      if (!words.length) return null;
+      const phrase = words.join('');
+      return words.length === 1 || books.some(b => b.hay.includes(phrase)) ? [phrase] : words;
+    }
+
+    function filterBooks(terms, ignoreCourse) {
+      return books.filter(b =>
+        (!terms || terms.every(t => b.hay.includes(t))) &&
+        (!f.tags.size || b.tags.some(t => f.tags.has(t))) &&
+        (!f.levels.size || f.levels.has(b.level)) &&
+        b.count >= f.min &&
+        b.apps.some(a => a.year >= f.from && a.year <= f.to) &&
+        (ignoreCourse || !f.courseCode || b.codes.has(f.courseCode)) &&
+        (ignoreCourse || !f.courseId || b.offerings.has(f.courseId)));
+    }
+
+    const bookFiltersOn = () =>
+      !!(f.q.trim() || f.tags.size || f.levels.size || f.min > 1);
+
+    /* 책 조건이 걸려 있으면 그 조건에 맞는 책을 지정한 강좌만 남긴다. 강좌 이름이나 설명이 검색어와 맞아도 남긴다. */
+    function filterCourses(terms) {
+      const filtering = bookFiltersOn();
+      const matched = filtering ? new Set(filterBooks(terms, true)) : null;
+      const out = [];
+      for (const c of COURSES) {
+        if (c.year < f.from || c.year > f.to) continue;
+        if (f.courseCode && c.code !== f.courseCode) continue;
+        const all = booksOf(c);
+        const hits = matched ? all.filter(b => matched.has(b)).length : all.length;
+        const textHit = !!terms && terms.every(t => c.hay.includes(t));
+        if (filtering && !hits && !textHit) continue;
+        out.push({ c, hits, total: all.length, filtering });
+      }
+      if (courseOrder === 'desc') out.reverse();
+      return out;
+    }
+
+    const byTitle = (a, b) => collator.compare(a.title, b.title);
+    /* 난이도가 없는 책은 어느 방향으로 정렬해도 뒤로 보낸다. */
+    const levelRank = (b, missing) => (LEVELS.includes(b.level) ? LEVELS.indexOf(b.level) : missing);
+    const SORTS = {
+      'count-desc': (a, b) => b.count - a.count || byTitle(a, b),
+      'count-asc': (a, b) => a.count - b.count || byTitle(a, b),
+      'title': byTitle,
+      'author': (a, b) => collator.compare(a.author, b.author) || byTitle(a, b),
+      'latest': (a, b) => b.latest - a.latest || b.count - a.count || byTitle(a, b),
+      'level-asc': (a, b) => levelRank(a, 9) - levelRank(b, 9) || b.count - a.count || byTitle(a, b),
+      'level-desc': (a, b) => levelRank(b, -1) - levelRank(a, -1) || b.count - a.count || byTitle(a, b)
+    };
+
+    /* ---------- 책 한 권의 조각들 ---------- */
+    function cover(b) {
+      const none = () => el('div', { class: 'none', 'aria-hidden': 'true' }, view === 'grid' ? b.title : '');
+      const box = b.aladin_url
+        ? el('a', {
+          class: 'cover', href: b.aladin_url, target: '_blank', rel: 'noopener noreferrer',
+          'aria-label': `${b.title}, 알라딘에서 ${b.aladin_matched ? '보기' : '검색'}`,
+          title: b.aladin_matched ? `알라딘에서 보기: ${b.aladin_title}` : '알라딘에서 같은 책을 확인하지 못해 검색 결과로 연결합니다'
+        })
+        : el('div', { class: 'cover' });
+      if (!b.cover) { box.append(none()); return box; }
+      const img = el('img', { src: encodeURI('데이터/' + b.cover), alt: '', loading: 'lazy', decoding: 'async' });
+      img.addEventListener('error', () => img.replaceWith(none()), { once: true });
+      box.append(img);
+      return box;
+    }
+
+    const tagButtons = b => b.orderedTags.map(t =>
+      el('button', { type: 'button', class: 'tag', 'data-tag': t, title: `${t} 분류가 붙은 책만 보기`, onclick: () => pickTag(t) }, t));
+
+    /* 학기마다 한 칸씩, 지정된 학기에 표시 */
+    function strip(b) {
+      const slots = new Set(b.apps.map(a => (a.year - YEAR0) * 2 + Number(a.term) - 1));
+      const ns = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(ns, 'svg');
+      svg.setAttribute('viewBox', `0 0 ${YEARS * 2} 1`);
+      svg.setAttribute('preserveAspectRatio', 'none');
+      const path = document.createElementNS(ns, 'path');
+      path.setAttribute('d', [...slots].map(s => `M${s + 0.1} 0h.8v1h-.8z`).join(''));
+      svg.append(path);
+      return el('span', {
+        class: 'strip', 'data-tag': b.primary_tag, role: 'img',
+        'aria-label': `${YEAR0}년부터 ${YEAR1}년 사이 지정 학기: ${[...new Set(b.apps.map(termText))].join(', ')}`,
+        title: `${YEAR0}–${YEAR1}년 중 지정된 학기`
+      }, svg);
+    }
+
+    const termRank = a => a.year * 10 + Number(a.term);
+    function courseItem(c) {
+      const [, name, renamed] = c.name.match(/^(.*?)\s*(\(변경명:.*\))?$/);
+      const label = el('span', { class: 'name', 'data-s': true }, name);
+      const li = el('li', null,
+        subjects.has(c.code)
+          ? el('button', { type: 'button', class: 'course-link', title: `${name}에서 지정한 책만 보기`, onclick: () => pickSubject(c.code) }, label)
+          : label, ' ',
+        renamed && el('span', { class: 'renamed', 'data-s': true }, renamed), renamed && ' ',
+        el('span', { class: 'code' }, `${c.code} ${c.apps.length}회`));
+      /* 참고 도서는 따로 표시하지 않고 구분이 없는 학기와 한 줄에 둔다. 학기도, 줄도 최근 것이 먼저 온다. */
+      const LABELS = ['주교재', '읽을거리', ''];
+      const lines = LABELS.map(role => [role, c.apps.filter(a => (LABELS.includes(a.role) ? a.role : '') === role).reverse()])
+        .filter(([, list]) => list.length)
+        .sort((a, b) => termRank(b[1][0]) - termRank(a[1][0]));
+      for (const [role, list] of lines) {
+        const line = el('span', { class: 'terms' }, role && el('em', null, role));
+        list.forEach((a, i) => line.append(el('span', null, termText(a) + (i < list.length - 1 ? ',' : '')), ' '));
+        li.append(line);
+      }
+      return li;
+    }
+
+    const courseList = b => el('ul', { class: 'courses', 'aria-label': '지정된 강의' },
+      ...[...b.courses].sort((x, y) => termRank(y.apps.at(-1)) - termRank(x.apps.at(-1))).map(courseItem));
+
+    /* 카드에서는 버튼을 눌러야 강좌 목록이 보인다. */
+    function courseToggle(b) {
+      const list = courseList(b);
+      list.hidden = true;
+      const label = '이 책을 사용한 모든 강좌 보기';
+      const button = el('button', { type: 'button', class: 'link', 'aria-expanded': 'false' }, label);
+      button.addEventListener('click', () => {
+        list.hidden = !list.hidden;
+        button.setAttribute('aria-expanded', !list.hidden);
+        if (list.hidden) {
+          button.textContent = label;
+          button.removeAttribute('aria-label');
+          button.removeAttribute('title');
+        } else {
+          button.innerHTML = '<svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 6.5 7 1.5l5.5 5"/></svg>';
+          button.setAttribute('aria-label', '강좌 접기');
+          button.title = '강좌 접기';
+        }
+      });
+      return el('div', { class: 'course-toggle' }, button, list);
+    }
+
+    const meter = level => el('span', { class: 'meter', 'aria-hidden': 'true' },
+      ...LEVELS.map((_, i) => el('i', { class: i <= LEVELS.indexOf(level) ? 'on' : null })));
+    const levelButton = b => b.level && el('button', {
+      type: 'button', class: 'level', title: `${b.level} 책만 보기${b.level_note ? ` · ${b.level_note}` : ''}`,
+      onclick: () => pickLevel(b.level)
+    }, meter(b.level), b.level);
+
+    const unknownMark = b => !b.identified && el('span', { class: 'unknown' }, '미확인');
+    const note = b => b.notes && el('p', { class: 'note' }, b.notes);
+    const summary = b => el('p', { class: 'summary', 'data-s': true }, b.summary);
+
+    function makeCard(b) {
+      return el('article', { class: 'card' },
+        el('div', { class: 'card-head' },
+          cover(b),
+          el('div', null,
+            el('h2', null, el('span', { 'data-s': true }, b.title), unknownMark(b)),
+            b.title_en && b.title_en !== b.title && el('p', { class: 'en', 'data-s': true }, b.title_en),
+            el('p', { class: 'by' },
+              el('span', { 'data-s': true }, b.author),
+              b.translator && el('br'),
+              b.translator && el('span', { 'data-s': true }, b.translator), b.translator && ' 옮김',
+              b.publisher && el('br'),
+              b.publisher && el('span', { class: 'pub' }, b.publisher)),
+            el('div', { class: 'tags' }, levelButton(b), ...tagButtons(b)))),
+        summary(b),
+        el('div', { class: 'usage' },
+          el('p', null, el('span', null, el('b', null, `${b.count}회`), ' 지정'), el('span', null, `최근 ${termLong(b.last)}`)),
+          strip(b)),
+        note(b),
+        courseToggle(b));
+    }
+
+    function makeRow(b) {
+      const toggle = el('button', { type: 'button', class: 'row-title', 'aria-expanded': 'false' }, el('span', { 'data-s': true }, b.title));
+      const main = el('tr', null,
+        el('td', null, cover(b)),
+        el('td', null, toggle, unknownMark(b), b.title_en && b.title_en !== b.title && el('small', { 'data-s': true }, b.title_en)),
+        el('td', null, el('span', { 'data-s': true }, b.author),
+          b.translator && el('small', null, el('span', { 'data-s': true }, b.translator), ' 옮김')),
+        el('td', { class: 'num' }, `${b.count}회`),
+        el('td', { class: 'levelcell' }, levelButton(b)),
+        el('td', { class: 'tagcell' }, ...tagButtons(b)),
+        el('td', { class: 'when' }, strip(b), el('small', null, termLong(b.last))),
+        el('td', { class: 'course' }, el('span', { 'data-s': true }, b.courses[0].name),
+          b.courses.length > 1 && el('small', null, `외 ${b.courses.length - 1}개 강의`)));
+      const row = { main, detail: null, open: false };
+      toggle.addEventListener('click', () => {
+        row.open = !row.open;
+        if (!row.detail) {
+          row.detail = el('tr', { class: 'detail' }, el('td', { colspan: 8 },
+            el('div', { class: 'detail-in' },
+              el('div', null, summary(b), strip(b), note(b),
+                b.publisher && el('p', { class: 'pub' }, b.publisher),
+                el('div', { class: 'tags' }, levelButton(b), ...tagButtons(b))),
+              el('div', null, courseList(b)))));
+        }
+        toggle.setAttribute('aria-expanded', row.open);
+        main.classList.toggle('open', row.open);
+        if (row.open) main.after(row.detail); else row.detail.remove();
+        fitDetails();
+        highlight();
+      });
+      return row;
+    }
+
+    /* 좁은 화면에서 숨긴 열만큼 펼친 줄의 너비(colspan)를 맞춘다. */
+    function fitDetails() {
+      const cols = [...document.querySelectorAll('thead th')].filter(th => th.offsetWidth).length;
+      if (cols) document.querySelectorAll('.detail > td').forEach(td => { td.colSpan = cols; });
+    }
+
+    /* ---------- 강좌 목록과 강좌 머리글 ---------- */
+    const bookCountText = ({ hits, total, filtering }) =>
+      filtering && hits !== total ? `도서 ${hits}/${total}권 보기` : `도서 ${total}권 보기`;
+
+    function makeCourseRow(r) {
+      const { c } = r;
+      const meta = [c.kind, c.credits && `${c.credits}학점`, `수업번호 ${c.suup}`].filter(Boolean).join(' · ');
+      return el('article', { class: 'course-row' },
+        el('h3', null, el('span', { 'data-s': true }, c.name), el('span', { class: 'code' }, c.code),
+          c.campus !== '서울' && el('span', { class: 'badge' }, c.campus)),
+        el('p', { class: 'meta' }, meta),
+        c.description && el('p', { class: 'desc', 'data-s': true }, c.description),
+        c.topic && el('p', { class: 'topic' }, el('span', { class: 'lbl' }, '이번 학기'), el('span', { 'data-s': true }, c.topic)),
+        el('div', { class: 'course-actions' },
+          r.total
+            ? el('button', { type: 'button', class: 'chip-btn', onclick: () => pickOffering(c.id) }, bookCountText(r))
+            : el('span', { class: 'muted' }, '지정 도서 없음'),
+          el('button', { type: 'button', class: 'link', onclick: () => openSyllabus(c.id) }, '강의계획서 보기'),
+          el('a', { class: 'link', href: c.portal_url, target: '_blank', rel: 'noopener noreferrer' }, '한양대 포털에서 열기')));
+    }
+
+    function courseGroups(list) {
+      const terms = new Map();
+      for (const r of list) {
+        const key = `${r.c.year}-${r.c.term}`;
+        if (!terms.has(key)) terms.set(key, []);
+        terms.get(key).push(r);
+      }
+      return [...terms.values()].map(rs => el('section', { class: 'term-group', 'aria-label': termLong(rs[0].c) },
+        el('h2', { class: 'term-label' }, `${rs[0].c.year}년`, el('small', null, `${rs[0].c.term}학기`)),
+        el('div', null, ...rs.map(makeCourseRow))));
+    }
+
+    function renderBanner() {
+      const box = $('courseBanner');
+      const s = subjects.get(f.courseCode);
+      if (!s || view === 'courses') { box.hidden = true; return; }
+      const c = courseById.get(f.courseId) || (s.offerings.length === 1 ? s.first : null);
+      const shown = c || s.last;
+      box.hidden = false;
+      fill(box,
+        el('div', { class: 'cb-head' },
+          el('div', null,
+            el('p', { class: 'cb-kicker' }, c ? `${termLong(c)} · 수업번호 ${c.suup}` : `${yearSpan(s)} · ${s.offerings.length}개 학기 전체`),
+            el('h2', null, c ? c.name : s.name, ' ', el('span', { class: 'code' }, s.code))),
+          el('div', { class: 'cb-actions' },
+            el('button', { type: 'button', class: 'btn', onclick: () => openSyllabus(shown.id) }, c ? '강의계획서' : '최근 강의계획서'),
+            el('button', { type: 'button', class: 'btn', onclick: () => { f.courseCode = ''; f.courseId = ''; update(); } }, '강좌 선택 해제'))),
+        shown.description && el('p', { class: 'cb-desc' }, shown.description),
+        c && c.topic && el('p', { class: 'topic' }, el('span', { class: 'lbl' }, '이번 학기'), c.topic),
+        s.names.length > 1 && !c && el('p', { class: 'topic' }, el('span', { class: 'lbl' }, '과목명'), s.names.join(' → ')),
+        s.offerings.length > 1 && el('div', { class: 'term-chips', role: 'group', 'aria-label': '학기 고르기' },
+          el('button', { type: 'button', class: 'term-chip', 'aria-pressed': !c, onclick: () => { f.courseId = ''; update(); } }, '모든 학기'),
+          ...s.offerings.map(o => el('button', {
+            type: 'button', class: 'term-chip', 'aria-pressed': o === c,
+            'aria-label': `${termLong(o)}, 지정 도서 ${booksOf(o).length}권`,
+            onclick: () => { f.courseId = o.id; update(); }
+          }, termText(o), el('small', null, `${booksOf(o).length}권`)))));
+    }
+
+    /* ---------- 강의계획서 창 ---------- */
+    let textsLoading = null;
+    function loadTexts() {
+      if (window.SYLLABUS_TEXT) return Promise.resolve();
+      textsLoading = textsLoading || new Promise((resolve, reject) => {
+        const s = document.createElement('script');
+        s.src = 'syllabus-text.js';
+        s.onload = resolve;
+        s.onerror = () => { textsLoading = null; reject(); };
+        document.head.append(s);
+      });
+      return textsLoading;
+    }
+
+    const field = (label, text) => text && el('div', { class: 'syl-field' }, el('b', null, label), el('p', null, text));
+    const fileLabel = t => ({ pdf: '원본 PDF 열기', hwp: '원본 HWP 받기', doc: '원본 DOC 받기' }[t] || `원본 ${t.toUpperCase()} 받기`);
+
+    function openSyllabus(id) {
+      const c = courseById.get(id);
+      if (!c) return;
+      const p = c.plan || {};
+      const n = booksOf(c).length;
+      $('sylKicker').textContent = `${termLong(c)} · ${c.code} · 수업번호 ${c.suup}`;
+      $('sylTitle').textContent = c.name;
+      $('sylEn').textContent = c.name_en || '';
+
+      const meta = [['이수구분', c.kind], ['학점', c.credits && `${c.credits}학점`], ['시간·강의실', c.time],
+        ['개설 학과', c.dept], ['캠퍼스', c.campus !== '서울' && c.campus], ['바뀐 과목명', c.renamed]].filter(([, v]) => v);
+      const textBox = el('div', null, c.has_text ? el('p', { class: 'muted' }, '본문을 불러오는 중입니다.') : el('p', { class: 'muted' }, '첨부 계획서에서 뽑은 본문이 없습니다. 아래 포털 입력 내용이나 포털 원문을 확인해 주세요.'));
+      const portalParts = [
+        field('과목 개요', p.summary),
+        field('수업 목표', [p.goals, ...(p.detail_goals || []).map(g => `• ${g}`)].filter(Boolean).join('\n')),
+        field('수업 내용', p.overview),
+        field('수업 방식', p.method && p.method.replace(/,/g, ', ')),
+        field('평가', (p.grading || []).join(' · ')),
+        p.weeks && p.weeks.length && el('div', { class: 'syl-field' }, el('b', null, '주차별 계획'),
+          el('ol', { class: 'syl-weeks' }, ...p.weeks.map(w => el('li', null, el('span', null, `${w.week}주`), w.subject)))),
+        p.books && p.books.length && el('div', { class: 'syl-field' }, el('b', null, '교재 칸'),
+          el('ol', { class: 'syl-weeks' }, ...p.books.map(b => el('li', null, [b.title, b.author, b.publisher].filter(Boolean).join(', ')))))
+      ].filter(Boolean);
+
+      fill($('sylBody'),
+        c.description && el('p', { class: 'cb-desc', style: 'margin-top:0' }, c.description),
+        c.topic && el('p', { class: 'topic' }, el('span', { class: 'lbl' }, '이번 학기'), c.topic),
+        c.note && el('p', { class: 'note', style: 'margin-top:10px' }, c.note),
+        el('div', { class: 'course-actions' },
+          n ? el('button', { type: 'button', class: 'chip-btn', onclick: () => { $('syllabus').close(); pickOffering(c.id); } }, `이 강좌의 도서 ${n}권 보기`)
+            : el('span', { class: 'muted' }, '지정 도서 없음'),
+          ...c.files.map(file => el('a', { class: 'link', href: encodeURI(file.path), target: '_blank', rel: 'noopener' }, fileLabel(file.type))),
+          el('a', { class: 'link', href: c.portal_url, target: '_blank', rel: 'noopener noreferrer' }, '한양대 포털에서 열기')),
+        meta.length && el('dl', { class: 'syl-meta' }, ...meta.flatMap(([k, v]) => [el('dt', null, k), el('dd', null, v)])),
+        el('h3', null, '첨부 계획서 본문'),
+        textBox,
+        el('details', c.has_text ? null : { open: true },
+          el('summary', null, '포털에 입력된 내용'),
+          portalParts.length ? el('div', null, ...portalParts) : el('p', { class: 'muted' }, '포털에 입력된 내용이 없습니다.')));
+
+      lastFocus = document.activeElement;
+      $('syllabus').showModal();
+      document.body.style.overflow = 'hidden';
+      $('sylBody').scrollTop = 0;
+      $('sylClose').focus();
+
+      if (c.has_text) {
+        loadTexts().then(() => {
+          const parts = (window.SYLLABUS_TEXT || {})[c.id] || [];
+          fill(textBox, ...parts.flatMap(part => [
+            parts.length > 1 && el('p', { class: 'syl-file' }, part.file),
+            el('pre', { class: 'syl-text' }, part.text)
+          ]));
+        }).catch(() => {
+          textBox.replaceChildren(el('p', { class: 'muted' }, 'syllabus-text.js 파일을 불러오지 못했습니다. 뷰어.html과 같은 폴더에 있는지 확인해 주세요.'));
+        });
+      }
+    }
+    let lastFocus = null;
+
+    /* 만든 요소는 다시 쓰므로 펼친 상태가 필터를 바꿔도 유지된다. */
+    const cards = new Map();
+    const rows = new Map();
+    const cached = (map, make, b) => map.get(b.id) || map.set(b.id, make(b)).get(b.id);
+
+    /* ---------- 화면 갱신 ---------- */
+    let currentTerms = null;
+
+    function render(lenient) {
+      currentTerms = parseQuery(f.q);
+      let list = filterBooks(currentTerms);
+      /* 한글 조합 중에는 마지막 글자가 덜 완성되어 결과가 잠깐 비므로, 그 글자를 빼고 찾는다. */
+      if (lenient && !list.length) {
+        currentTerms = parseQuery(f.q.slice(0, -1));
+        list = filterBooks(currentTerms);
+      }
+      list.sort(SORTS[sort]);
+      renderBanner();
+
+      if (view === 'courses') {
+        const found = filterCourses(currentTerms);
+        $('grid').hidden = true;
+        $('tableBox').hidden = true;
+        $('courseList').hidden = !found.length;
+        $('empty').hidden = !!found.length;
+        $('emptyTitle').textContent = '조건에 맞는 강좌가 없습니다';
+        $('emptyText').textContent = '위에 표시된 조건을 하나씩 지우거나 한 번에 모두 지워 보세요.';
+        $('courseList').replaceChildren(...courseGroups(found));
+      } else {
+        const grid = view === 'grid';
+        $('courseList').hidden = true;
+        $('grid').hidden = !grid || !list.length;
+        $('tableBox').hidden = grid || !list.length;
+        $('empty').hidden = !!list.length;
+        const chosen = courseById.get(f.courseId);
+        $('emptyTitle').textContent = chosen && !booksOf(chosen).length ? '이 강좌에는 지정 도서가 없습니다' : '조건에 맞는 책이 없습니다';
+        $('emptyText').textContent = chosen && !booksOf(chosen).length
+          ? '위의 강의계획서 버튼으로 수업 내용을 확인하거나, 다른 학기를 골라 보세요.'
+          : '위에 표시된 조건을 하나씩 지우거나 한 번에 모두 지워 보세요.';
+        if (grid) {
+          $('grid').replaceChildren(...list.map(b => cached(cards, makeCard, b)));
+        } else {
+          $('rows').replaceChildren(...list.flatMap(b => {
+            const r = cached(rows, makeRow, b);
+            return r.open ? [r.main, r.detail] : [r.main];
+          }));
+          fitDetails();
+        }
+      }
+      syncControls();
+      highlight();
+    }
+
+    function conditions() {
+      const c = [];
+      if (f.q.trim()) c.push([`검색: ${f.q.trim()}`, () => { f.q = ''; }]);
+      const chosen = courseById.get(f.courseId);
+      if (chosen) c.push([`강좌: ${termText(chosen)} ${chosen.name}`, () => { f.courseCode = ''; f.courseId = ''; }]);
+      else if (subjects.has(f.courseCode)) c.push([`과목: ${subjects.get(f.courseCode).name}`, () => { f.courseCode = ''; }]);
+      for (const t of TAGS) if (f.tags.has(t)) c.push([`분류: ${t}`, () => { f.tags.delete(t); }]);
+      for (const l of LEVELS) if (f.levels.has(l)) c.push([`난이도: ${l}`, () => { f.levels.delete(l); }]);
+      if (f.min > 1) c.push([`${f.min}회 이상`, () => { f.min = 1; }]);
+      if (f.from !== YEAR0 || f.to !== YEAR1) {
+        c.push([f.from === f.to ? `${f.from}년 지정` : `${f.from}–${f.to}년 지정`, () => { f.from = YEAR0; f.to = YEAR1; }]);
+      }
+      return c;
+    }
+
+    function crossIcon() {
+      const t = document.createElement('template');
+      t.innerHTML = '<svg width="9" height="9" viewBox="0 0 9 9" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 1l7 7M8 1L1 8"/></svg>';
+      return t.content.firstChild;
+    }
+
+    function syncControls() {
+      if ($('q').value !== f.q) $('q').value = f.q;
+      document.querySelectorAll('input[name="tag"]').forEach(i => { i.checked = f.tags.has(i.value); });
+      document.querySelectorAll('input[name="level"]').forEach(i => { i.checked = f.levels.has(i.value); });
+      $('min').value = f.min;
+      $('minOut').textContent = `${f.min}회 이상`;
+      $('from').value = f.from;
+      $('to').value = f.to;
+      $('yearOut').textContent = f.from === f.to ? `${f.from}년` : `${f.from}–${f.to}`;
+      $('yearHint').textContent = f.from === YEAR0 && f.to === YEAR1 ? '전체' : `${f.to - f.from + 1}개 연도`;
+      $('sort').value = sort;
+      $('courseOrder').value = courseOrder;
+      $('sortWrap').hidden = view === 'courses';
+      $('courseOrderWrap').hidden = view !== 'courses';
+      $('q').placeholder = view === 'courses' ? '강좌명, 학수번호, 설명, 도서 검색' : '제목, 저자, 소개, 강의명 검색';
+      document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
+
+      $('courseSel').value = f.courseCode;
+      const subject = subjects.get(f.courseCode);
+      const termSel = $('termSel');
+      termSel.hidden = !subject || subject.offerings.length < 2;
+      if (subject && termSel.dataset.code !== subject.code) {
+        termSel.dataset.code = subject.code;
+        termSel.replaceChildren(el('option', { value: '' }, `모든 학기 (${subject.offerings.length}개)`),
+          ...subject.offerings.map(o => el('option', { value: o.id }, `${termLong(o)} · 도서 ${booksOf(o).length}권`)));
+      }
+      termSel.value = f.courseId;
+      [...$('hist').children].forEach((bar, i) => bar.classList.toggle('on', YEAR0 + i >= f.from && YEAR0 + i <= f.to));
+
+      const root = document.documentElement;
+      root.style.setProperty('--from', f.from - YEAR0);
+      root.style.setProperty('--to', f.to - YEAR0 + 1);
+      root.style.setProperty('--years', YEARS);
+      $('main').classList.toggle('ranged', f.from !== YEAR0 || f.to !== YEAR1);
+
+      document.querySelectorAll('th[data-sort]').forEach(th => {
+        const key = th.dataset.sort;
+        const dir = sort.endsWith('-asc') ? 'ascending' : sort.endsWith('-desc') || sort === 'latest' ? 'descending' : 'ascending';
+        if (sort.startsWith(key)) th.setAttribute('aria-sort', dir); else th.removeAttribute('aria-sort');
+      });
+
+      const conds = conditions();
+      $('conds').replaceChildren(
+        ...conds.map(([label, clear]) => el('button', {
+          type: 'button', class: 'cond', 'aria-label': `${label} 조건 지우기`, onclick: () => { clear(); update(); }
+        }, label, crossIcon())),
+        ...(conds.length > 1 ? [el('button', { type: 'button', class: 'link', onclick: reset }, '모두 지우기')] : []));
+      $('openFiltersLabel').textContent = conds.length ? `필터 펼치기, 조건 ${conds.length}개 적용 중` : '필터 펼치기';
+      $('layout').classList.toggle('collapsed', collapsed);
+      $('collapseFilters').setAttribute('aria-expanded', !collapsed);
+    }
+
+    /* 검색어 표시. 지원하지 않는 브라우저에서는 표시만 생략된다. */
+    function highlight() {
+      if (!window.CSS || !CSS.highlights || typeof Highlight === 'undefined') return;
+      CSS.highlights.delete('found');
+      if (!currentTerms) return;
+      const esc = c => c.replace(/[.*+?^${}()|[\]\\\/-]/g, '\\$&');
+      const re = new RegExp(currentTerms.map(t => [...t].map(esc).join('\\s*')).join('|'), 'gi');
+      const found = new Highlight();
+      const scope = { grid: $('grid'), table: $('rows'), courses: $('courseList') }[view];
+      for (const node of scope.querySelectorAll('[data-s]')) {
+        const text = node.firstChild;
+        if (!text) continue;
+        for (const m of text.data.matchAll(re)) {
+          const r = new Range();
+          r.setStart(text, m.index);
+          r.setEnd(text, m.index + m[0].length);
+          found.add(r);
+        }
+      }
+      CSS.highlights.set('found', found);
+    }
+
+    function update(lenient) {
+      render(lenient);
+      const top = $('layout').offsetTop;
+      if (window.scrollY > top) window.scrollTo(0, top);
+    }
+
+    function reset() { f = initial(); update(); }
+
+    /* 강좌 하나를 고르면 그 강좌의 책을 보여 준다. 강좌 목록에서 왔으면 마지막으로 쓰던 책 보기로 돌아간다. */
+    function pickOffering(id) {
+      const c = courseById.get(id);
+      if (!c) return;
+      f.courseCode = c.code;
+      f.courseId = c.id;
+      if (view === 'courses') view = bookView;
+      update();
+    }
+
+    function pickSubject(code) {
+      f.courseCode = code;
+      f.courseId = '';
+      update();
+    }
+
+    function pickLevel(l) {
+      f.levels = new Set([l]);
+      update();
+    }
+
+    /* 태그를 누르면 그 태그가 붙은 책만 보여 준다. */
+    function pickTag(t) {
+      f.tags = new Set([t]);
+      update();
+    }
+
+    /* ---------- 머리글과 필터 만들기 ---------- */
+    $('tags').append(...TAGS.map(t => el('label', { class: 'opt', 'data-tag': t },
+      el('input', { type: 'checkbox', name: 'tag', value: t }), el('span', { class: 'dot' }), t,
+      el('span', { class: 'n' }, num(books.filter(b => b.tags.includes(t)).length)))));
+
+    const perYear = Array.from({ length: YEARS }, (_, i) => allApps.filter(a => a.year === YEAR0 + i).length);
+    const peak = Math.max(...perYear);
+    /* 막대를 누르면 그 해만 고른다. 이미 그 해만 골라져 있으면 전체로 되돌린다. */
+    $('hist').append(...perYear.map((n, i) => el('i', {
+      style: `height:${(n / peak) * 100}%`, title: `${YEAR0 + i}년 · 지정 ${num(n)}회`,
+      onclick: () => {
+        const y = YEAR0 + i;
+        if (f.from === y && f.to === y) { f.from = YEAR0; f.to = YEAR1; } else { f.from = y; f.to = y; }
+        update();
+      }
+    })));
+    for (const id of ['from', 'to']) {
+      $(id).min = YEAR0;
+      $(id).max = YEAR1;
+    }
+    document.documentElement.style.setProperty('--years', YEARS);
+
+    const levelCount = l => books.filter(b => b.level === l).length;
+    if (books.some(b => b.level)) {
+      $('levels').append(...LEVELS.map(l => el('label', { class: 'opt' },
+        el('input', { type: 'checkbox', name: 'level', value: l }), meter(l), l,
+        el('span', { class: 'n' }, num(levelCount(l))))));
+    } else {
+      $('levelField').hidden = true;
+      document.querySelectorAll('#sort option[value^="level"]').forEach(o => o.remove());
+    }
+    $('min').max = MAX_COUNT;
+
+    if (COURSES.length) {
+      $('courseSel').append(el('option', { value: '' }, `전체 강좌 (${subjects.size}개 과목)`),
+        ...[...subjects.values()].map(s => el('option', { value: s.code }, `${s.name} · ${yearSpan(s)}`)));
+    } else {
+      $('courseField').hidden = true;
+      document.querySelector('[data-view="courses"]').hidden = true;
+    }
+
+    /* ---------- 입력 연결 ---------- */
+    let settle;
+    $('q').addEventListener('input', e => {
+      f.q = e.target.value;
+      clearTimeout(settle);
+      update(e.isComposing);
+      if (e.isComposing) settle = setTimeout(update, 600);
+    });
+    $('tags').addEventListener('change', e => {
+      if (e.target.checked) f.tags.add(e.target.value); else f.tags.delete(e.target.value);
+      update();
+    });
+    $('min').addEventListener('input', e => { f.min = Number(e.target.value); update(); });
+    /* 한 손잡이가 다른 손잡이를 넘어가면 다른 쪽도 함께 민다. */
+    $('from').addEventListener('input', e => { f.from = Number(e.target.value); f.to = Math.max(f.to, f.from); update(); });
+    $('to').addEventListener('input', e => { f.to = Number(e.target.value); f.from = Math.min(f.from, f.to); update(); });
+    $('levels').addEventListener('change', e => {
+      if (e.target.checked) f.levels.add(e.target.value); else f.levels.delete(e.target.value);
+      update();
+    });
+    $('sort').addEventListener('change', e => { sort = e.target.value; update(); });
+    document.querySelectorAll('th[data-sort] button').forEach(btn => btn.addEventListener('click', () => {
+      const key = btn.parentElement.dataset.sort;
+      sort = key === 'count' ? (sort === 'count-desc' ? 'count-asc' : 'count-desc')
+        : key === 'level' ? (sort === 'level-asc' ? 'level-desc' : 'level-asc')
+        : key;
+      update();
+    }));
+    document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => {
+      view = b.dataset.view;
+      if (view !== 'courses') bookView = view;
+      update();
+    }));
+    $('courseOrder').addEventListener('change', e => { courseOrder = e.target.value; update(); });
+    $('courseSel').addEventListener('change', e => { f.courseCode = e.target.value; f.courseId = ''; update(); });
+    $('termSel').addEventListener('change', e => { f.courseId = e.target.value; update(); });
+    $('toCourses').addEventListener('click', () => {
+      view = 'courses';
+      if ($('filters').classList.contains('is-open')) sheet(false);
+      update();
+    });
+    $('emptyReset').addEventListener('click', reset);
+    /* 제목을 누르면 필터, 정렬, 보기 방식, 사이드바를 모두 처음 상태로 되돌린다. */
+    $('home').addEventListener('click', () => {
+      collapsed = false;
+      try { localStorage.removeItem('viewer.filtersCollapsed'); } catch (e) { /* 저장소를 쓸 수 없어도 화면은 바뀐다. */ }
+      sort = 'count-desc';
+      courseOrder = 'desc';
+      view = bookView = 'grid';
+      reset();
+      window.scrollTo(0, 0);
+    });
+
+    const dialog = $('syllabus');
+    $('sylClose').addEventListener('click', () => dialog.close());
+    let pressedBackdrop = false;
+    dialog.addEventListener('pointerdown', e => { pressedBackdrop = e.target === dialog; });
+    dialog.addEventListener('click', e => { if (pressedBackdrop && e.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => {
+      document.body.style.overflow = $('filters').classList.contains('is-open') ? 'hidden' : '';
+      if (lastFocus && lastFocus.isConnected) lastFocus.focus();
+    });
+
+    /* 넓은 화면에서는 필터 사이드바를 접고 펼친다. 상태는 다음에 열 때도 유지한다. */
+    const wide = matchMedia('(min-width: 961px)');
+    function setCollapsed(value) {
+      collapsed = value;
+      try { localStorage.setItem('viewer.filtersCollapsed', value ? '1' : '0'); } catch (e) { /* 저장하지 못해도 화면은 바뀐다. */ }
+      syncControls();
+      (value ? $('openFilters') : $('collapseFilters')).focus();
+    }
+    $('collapseFilters').addEventListener('click', () => setCollapsed(true));
+    new ResizeObserver(fitDetails).observe($('tableBox'));
+
+    /* 좁은 화면에서는 필터를 전체 화면으로 연다. */
+    const sheet = open => {
+      $('filters').classList.toggle('is-open', open);
+      $('main').inert = open;
+      $('top').inert = open;
+      $('foot').inert = open;
+      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) $('filters').scrollTop = 0;
+      (open ? $('filters') : $('openFilters')).focus();
+    };
+    $('openFilters').addEventListener('click', () => (wide.matches ? setCollapsed(false) : sheet(true)));
+    $('closeBottom').addEventListener('click', () => sheet(false));
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      if (dialog.open) dialog.close();
+      else if ($('filters').classList.contains('is-open')) sheet(false);
+    });
+    wide.addEventListener('change', e => {
+      if (e.matches && $('filters').classList.contains('is-open')) sheet(false);
+    });
+
+    render();
+  }
+
+  function fail() {
+    $('filters').remove();
+    $('collapseFilters').remove();
+    $('openFilters').remove();
+    $('main').replaceChildren(el('div', { class: 'empty', style: 'border:0' },
+      el('h2', null, '도서 자료를 불러오지 못했습니다'),
+      el('p', null, 'catalog-data.js 파일이 뷰어.html과 같은 폴더에 있는지 확인한 뒤 다시 열어 주세요.')));
+  }
+
+  /* 만든이 창은 도서 자료를 불러오지 못해도 열린다. */
+  const about = $('about');
+  let pressedOutside = false;
+  $('aboutOpen').addEventListener('click', () => { about.showModal(); document.body.style.overflow = 'hidden'; });
+  $('aboutClose').addEventListener('click', () => about.close());
+  const outside = e => {
+    const r = about.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  about.addEventListener('pointerdown', e => { pressedOutside = outside(e); });
+  about.addEventListener('click', e => { if (pressedOutside && e.target === about && outside(e)) about.close(); });
+  about.addEventListener('close', () => { document.body.style.overflow = ''; });
+
+  if (Array.isArray(window.CATALOG) && window.CATALOG.length) start(window.CATALOG);
+  else fetch('catalog.json').then(r => r.json()).then(start).catch(fail);
+})();
+</script>
+</body>
+</html>

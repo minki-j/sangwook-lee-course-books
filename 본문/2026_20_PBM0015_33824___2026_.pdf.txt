@@ -1,0 +1,38 @@
+[ PBM0015 암호화폐정보철학 수업계획서 (2026년 가을학기) ]
+★ 수업시간 및 강의실: 매주 화요일, 오후 1시~4시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 면담이 필요한 경우 전자우편을 통해 담당교수와 미리 상의하기 바랍니다.
+★ 수업 소개: 이번 학기 수업은 현대 정보철학의 여러 중요한 쟁점을 다루고 있는 논문 
+모음집에서 각자의 연구 관심과 관련된 논문을 수강생 스스로 선택하여 발제하고 함께 
+토론하는 세미나 방식으로 진행됩니다. 수강생들은 매주 지정된 읽을거리를 미리 읽고 
+수업에 들어와서 발제와 토론에 적극적으로 참여해야 하며, 학기말에 수업 내용과 연관된 
+철학적 주제로 연구보고서(분량 10매 내외, PDF 파일)를 제출해야 합니다.
+★ 평가: 발제 및 수업참여(40%) + 기말보고서(50%) + 출석(10%) 
+★ 참고 도서
+- 인포메이션, 제임스 글릭 지음, 박래선, 김태훈 옮김 (동아시아)
+- 정보철학 입문, 루치아노 플로리디 지음, 석기용 옮김 (필로소픽)
+- 감시 자본주의 시대, 쇼샤나 주보프 지음, 김보영 옮김 (문학사상사)
+- 알고리즘, 패러다임, 법, 로레인 태스턴 지음, 홍성욱, 황정하 옮김 (까치)
+- 포스트휴먼이 몰려온다, 신상규 외 지음 (아카넷)
+- 포스트휴먼으로 살아가기, 신상규 외 지음 (아카넷)
+- 인공지능 시대의 철학자들, 김재희 외 지음 (사월의책)
+- Floridi, Luciano 2011, The Philosophy of Information, Oxford: Oxford University 
+Press.
+★ 발제를 위한 논문 모음집
+- Adriaans, Pieter and Benthem, Johan van (eds.) 2006, Philosophy of Information, 
+(Handbook of the Philosophy of Science Vol. 8), Amsterdam: North-Holland.
+- Floridi, Luciano (ed.) 2004, The Blackwell Guide to the Philosophy of Computing 
+and Information, Oxford: Blackwell.
+- Floridi, Luciano (ed.) 2016, The Routledge Handbook of Philosophy of Information, 
+New York: Routledge.
+- Hildebrandt, Mireille, Berg, Bibi Van Den (eds.) 2018, Information, Freedom, and 
+Property: The Philosophy of Law Meets the Philosophy of Technology, London: 
+Taylor & Francis Ltd.
+★ 수업진행
+※ 다음 수업 내용은 고정된 것이 아니며 수업 진행 과정에서 필요에 따라 조정될 수 있다.
+
+제1주: 수업소개
+제2주 ~ 제7주: 발제 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제15주: 발제 및 토론
+제16주: 종합 토론 (기말 연구보고서 제출)

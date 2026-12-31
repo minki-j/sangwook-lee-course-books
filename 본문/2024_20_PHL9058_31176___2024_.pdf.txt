@@ -1,0 +1,24 @@
+[ PHL9058 과학기술윤리학특강 수업계획서 (2024년 가을학기) ]
+★ 수업시간 및 강의실: 매주 화요일, 오후 2시~5시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 면담이 필요한 경우 전자우편을 통해 담당교수와 미리 상의하기 바랍니다.
+★ 수업 소개: 이번 학기 수업은 현대 영미 과학기술윤리학의 여러 중요한 쟁점 중에서 
+수강생들의 지적 배경과 영미철학 관련 선행지식을 고려하여 적절한 주제를 정해 관련 
+책이나 논문을 함께 읽으며 논의하는 방식으로 진행한다. 상황에 따라 현eo 영미철학의 
+핵심 주제 중 최근 학계의 관심이 집중되는 주제나 영미철학의 고전을 중심으로 수업이 
+진행될 수도 있다. 수강생들은 발제와 토론에 적극적으로 참여하고 기말에 수업 내용과 
+연관된 철학적 주제로 연구보고서를 제출해야 한다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 참고 도서
+- Dubber, Markus D., Pascuale, Frank, and Das Snit (eds.) 2021, Oxford Handbook 
+of Ethics of AI,  Oxford: Oxford University Press.
+- Clark, Andy 2023, The Experience Machine: How Our Minds Predict and Shape 
+Reality, New York: Pantheon Books.
+- Chalmer, David J. 2023, Reality+: Virtual Worlds and the Problems of Philosophy, 
+New York: Penguin Books.
+★ 수업진행 
+제1주: 수업소개
+제2주 ~ 제7주: 발제 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제15주: 발제 및 토론
+제16주: 종합 토론 (기말 연구보고서 제출)

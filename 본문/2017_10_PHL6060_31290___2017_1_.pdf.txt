@@ -1,0 +1,32 @@
+[ PHL6060 기술철학연구 수업계획서 (2017년 봄학기) ]
+★ 수업시간 및 강의실: 매주 수요일 오전 9시-12시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 담당교수에게 개별적으로 연락하여 면담 약속을 잡기 바랍니다.
+★ 수업 소개: 이번 학기 수업에서는 최근 학계와 대중매체 모두의 관심을 끌고 있는 
+인공지능과 관련된 다양한 쟁점을 살펴본다. 이를 위해 우선 인공지능 기술의 현황을 
+관련 연구자의 시각에서 먼저 살펴보고 다음으로 인공지능 기술이 제기하는 여러 
+문화적, 인식론적, 존재론적 쟁점을 논의한다. 이 과정에서 최근 주목받고 있는 
+초지능(superintelligence)의 가능성과 그것이 갖는 인문학적 함의 등에 대한 논의도 
+다루어질 것이다. 이에 더해 인공지능과 관련된 철학적 논의와 유사한 쟁점을 가진 
+인간능력 강화기술(ehnacement technology)에 대한 논의도 검토한다. 수업은 매주 
+지정된 글을 읽고 토론하는 방식으로 이루어진다. 수강생들은 발제와 토론에 
+적극적으로 참여하고 기말에 수업 내용과 연관지을 수 있는 철학적 주제에 대한 
+연구보고서를 제출해야 한다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 함께 읽을 책
+- Murray Shanahan 2015, The Technological Singularity, Cambridge, MA: The MIT Press.
+- Ray Kurzweil 2012, How to Create A Mind: The Secret of Human Thought Revealed, 
+New York: Penguin Books. (번역본: 레이 커즈웨일, 마음의 탄생, 크레센도.)
+- Allan Buchanan 2011, Better Than Human: The Promise and Perils of Enhancing 
+Ourselves, Oxford: Oxford University Press. (번역본: 앨런 부캐넌, 인간보다 나은 
+인간, 로도스)
+- Robert M. Geraci 2010, Apocalytic AI: Visions of Heaven in Robotics, Artificial 
+Intelligence, and Virtual Reality, Oxford: Oxford University Press.
+★ 수업진행
+제1주: 수업소개
+제2주 ~ 제4주: Shanahan 2015
+제5주 ~ 제7주: Kurzweil 2012 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제11주: Buchanan 2011 
+제12주 ~ 제14주: Gerachi 2010
+제15주: 종합 토론

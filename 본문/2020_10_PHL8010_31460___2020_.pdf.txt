@@ -1,0 +1,23 @@
+[ PHL8010 심리철학특강 수업계획서 (2020년 봄학기) ]
+★ 수업시간 및 강의실: 매주 월요일, 오전 10시~1시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 담당교수에게 개별적으로 연락하여 면담 약속을 잡기 바랍니다.
+★ 수업 소개: 이번 학기 수업은 현대 영미 마음철학의 여러 주제 중 최근 주목받고 있는 로봇 및 
+인공지능의 마음에 대해 윤리학적 쟁점을 중심으로 공부한다. 수업은 이 주제를 다룬 최근 
+논문을 함께 읽는 방식으로 진행된다. 수강생들은 발제와 토론에 적극적으로 참여하고 기말에 
+수업 내용과 연관지을 수 있는 철학적 주제에 대한 연구보고서를 제출해야 한다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 참고도서
+- *Patrick Lin, Ryan Jenkins, & Keith Abney (eds.) 2017, Robot Ethics 2.0, from Autonomous Cars 
+to Artificial Intelligence, Oxford: Oxford University Press.
+- Patrick, Lin, Keith Abney, & George A. Bekey 2012, Robot Ethics, The Ethical and Social 
+Implications of Robotics, Cambridge, MA: The MIT Press.
+- David J. Gunkel 2017, The Machine Question: Critical Perspectives on AI, Robots, and Ethics, 
+Cambridge, MA: The MIT Press.
+- Mark Coeckelbergh 2020, AI Ethics, Cambridge, MA: The MIT Press.
+★ 수업진행 (보다 구체적인 수업진행 과정은 첫 수업시간에 결정될 예정임.)
+제1주: 수업소개
+제2주 ~ 제7주: 발제 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제14주: 발제 및 토론
+제15주: 종합 토론 (기말 연구보고서 제출)

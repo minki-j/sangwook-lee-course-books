@@ -1,0 +1,24 @@
+[ PHL8029 분석철학연습2 수업계획서 (2014년 가을학기) ]
+★ 수업시간 및 강의실: 매주 월요일 오전 10시-1시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 담당교수에게 개별적으로 연락하여 면담 약속을 잡기 바랍니다.
+★ 수업 소개: 이번 학기 수업에서는 최근 영미 과학철학의 최근 연구 동향을 경험주의 관련 주제를 
+중심으로 살펴본다. 다루어질 가능한 주제로는 측정, 모형만들기, 증거, 실재론, 표상, 
+흉내내기(simulation) 등을 포함한다. 바스 반프라센, 장하석, 폴 험프리스의 책이 주로 사용될 예정이다. 
+수업은 매주 지정된 글을 읽고 토론하는 방식으로 이루어진다. 수강생들은 발제와 토론에 적극적으로 
+참여하고 기말에 수업 내용과 연관지을 수 있는 철학적 주제에 대한 연구보고서를 제출해야 한다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 관련 도서
+- Bas C. Van Fraassen 2004, The Empirical Stance, New Haven: Yale University Press.
+- Bas C. Van Fraassen 2010, Scientific Representation: Paradoxes of Perspective, Oxford: 
+Oxford University Press.
+- Hasok Chang 2007, Inventing Temperature: Measurement and Scientific Progress, Oxford: 
+Oxford University Press.
+- Hasok Chang 2014, Is Water H20: Evidence, Realism and Pluralism, New York: Springer USA.
+- Paul Humphreys 2006, Extending Ourselves: Computational Science, Empiricism, and Scientific 
+Method, 2nd revised edition, Oxford: Oxford University Press. 
+★ 수업진행
+제1주: 수업소개
+제2주 - 제7주: 경험주의 과학철학 주제 강독 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 - 제16주: 경험주의 과학철학 주제 강독 및 토론

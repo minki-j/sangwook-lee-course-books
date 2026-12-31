@@ -1,0 +1,31 @@
+[ PHL6062 과학철학연구 수업계획서 (2019년 가을학기) ]
+★ 수업시간 및 강의실: 매주 월요일, 오후 2시~5시, 인문관 407호
+★ 담당교수: 이상욱 (dappled@hanyang.ac.kr, 인문관 423호, ext. 0795)
+★ Office Hour: 담당교수에게 개별적으로 연락하여 면담 약속을 잡기 바랍니다.
+★ 수업 소개: 이번 학기 수업은 현대 영미과학철학의 여러 주제 중 수강생들의 지적 배경과 학습 
+요구를 고려해 한 주제를 선택하여 이를 집중적으로 논의한다. 선택 가능한 주제로는 최근 
+주목을 받고 있는 ‘확장된 마음(Extended Mind)’에 대한 앤디 클락의 논의나 필립 키처의 
+과학과 민주주의에 대한 연구 혹은 자연주의적 윤리학 연구, 반프라센의 경험주의적 표상에 
+대한 연구 등을 들 수 있다. 수강생들은 발제와 토론에 적극적으로 참여하고 기말에 수업 
+내용과 연관지을 수 있는 철학적 주제에 대한 연구보고서를 제출해야 한다.
+★ 평가: 기말보고서(50%) + 발제 및 수업참여(40%) + 출석(10%) 
+★ 참고도서
+- Andy Clark 2004, Natural Born Cyborgs: Mind, Technologies, and the Future of Human 
+Intelligence, Oxford: Oxford University Press. (번역본: 앤디 클락, 내추럴-본 사이보그, 
+아카넷.)
+- Andy Clark 2010, Supersizing the Mind: Embodiment, Action, and Cognitive Extension, Oxford: 
+Oxford University Press. (번역본: 앤디 클락, 슈퍼사이징 더 마인드, 교육과학사.)
+- Andy Clark 2016, Surfing Uncertainty: Prediction, Action, and Embodied Mind, Oxford: Oxford 
+University Press.
+- Philip Kitcher 2003, Science, Truth, and Democracy, New York: Oxford University Press.
+- Philip Kitcher 2010, Science in a Democratic Society, New York: Oxford University Press.
+- Philip Kitcher 2014, The Ethical Project, Cambridge, MA: Harvard University Press.
+- Bas C. Van Fraassen 2004, The Empircal Stance, Yale University Press.
+- Bas C. Van Fraassen 2010, Scientific Representation: Paradoxes of Perspective, Oxford: Oxford 
+University Press.
+★ 수업진행 (보다 구체적인 수업진행 과정은 첫 수업시간에 결정될 예정임.)
+제1주: 수업소개
+제2주 ~ 제7주: 발제 및 토론 
+제8주; 중간시험 기간 (Reading Week)
+제9주 ~ 제14주: 발제 및 토론
+제15주: 종합 토론 (기말 연구보고서 제출)

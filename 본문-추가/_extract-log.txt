@@ -1,0 +1,12 @@
+OK 2003_10_PHL2021_11146___2003_1_.hwp: 2206 bytes, hangul=504, raw-deflate 25016 -> 13192; paragraphs=26
+OK 2003_10_PHL4005_11215___2003_.hwp: 4518 bytes, hangul=1139, raw-deflate 28541 -> 22903; paragraphs=53
+OK 2003_10_PHL4034_12779___2003_1_.hwp: 2899 bytes, hangul=702, raw-deflate 26122 -> 16756; paragraphs=26
+OK 2003_20_PHL4021_11112___2003_.hwp: 2481 bytes, hangul=627, raw-deflate 25311 -> 15850; paragraphs=35
+OK 2003_20_PHL4035_12906___2003_.hwp: 2836 bytes, hangul=688, raw-deflate 26076 -> 16443; paragraphs=26
+OK 2004_10_GEN4091_13343_20041013343___2004_.hwp: 3574 bytes, hangul=939, raw-deflate 26529 -> 16885; paragraphs=34
+OK 2004_10_PHL4005_11085_20041011085___2004_.hwp: 12417 bytes, hangul=3290, raw-deflate 34202 -> 45628; paragraphs=150
+OK 2004_10_PHL4034_12379_20041012379___2004_.hwp: 3231 bytes, hangul=783, raw-deflate 26702 -> 17965; paragraphs=28
+OK 2004_20_PHL4021_14144_20042014144___2004_.hwp: 4569 bytes, hangul=1183, raw-deflate 28278 -> 22624; paragraphs=57
+OK 2004_20_PHL4035_15960_20042015960___2004_.hwp: 4574 bytes, hangul=1149, raw-deflate 28992 -> 24007; paragraphs=54
+OK 2005_10_PHL4005_12306_20051012306___2005_.hwp: 3617 bytes, hangul=923, raw-deflate 27092 -> 20896; paragraphs=52
+OK 2005_10_PHL4034_13036_20051013036___2005_.hwp: 5266 bytes, hangul=1324, raw-deflate 29517 -> 28071; paragraphs=60
