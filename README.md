@@ -2,7 +2,7 @@
 
 한양대학교 철학과 이상욱 교수님의 강의계획서(2002–2026년, 169개 강좌)와 그 강의에 지정된 책 605권을 모아 볼 수 있는 웹사이트입니다.
 
-**웹사이트:** https://sangwook-lee-books-production.up.railway.app
+**웹사이트:** https://prof-sangwook-lee-lecture-book.up.railway.app
 
 ## 자료 출처
 
