@@ -745,7 +745,7 @@
           ? el('button', { type: 'button', class: 'course-link', title: `${name}에서 지정한 책만 보기`, onclick: () => pickSubject(c.code) }, label)
           : label, ' ',
         renamed && el('span', { class: 'renamed', 'data-s': true }, renamed), renamed && ' ',
-        el('span', { class: 'code' }, `${c.code} ${c.apps.length}회`));
+        el('span', { class: 'code' }, `${c.apps.length}회`));
       /* 참고 도서는 따로 표시하지 않고 구분이 없는 학기와 한 줄에 둔다. 학기도, 줄도 최근 것이 먼저 온다. */
       const LABELS = ['주교재', '읽을거리', ''];
       const lines = LABELS.map(role => [role, c.apps.filter(a => (LABELS.includes(a.role) ? a.role : '') === role).reverse()])
