@@ -2,7 +2,7 @@
 
 한양대학교 철학과 이상욱 교수님의 강의계획서(2002–2026년, 169개 강좌)와 그 강의에 지정된 책 605권을 모아 볼 수 있는 웹사이트입니다.
 
-**웹사이트:** https://prof-sangwook-lee-lecture-book.up.railway.app
+**웹사이트:** https://prof-sangwook-lee-course-books.up.railway.app
 
 ## 자료 출처
 
@@ -31,6 +31,8 @@ python3 -m http.server 8765
 |------|------|
 | `뷰어.html` | 웹사이트. 배포할 때 `index.html`이 됩니다. |
 | `catalog-data.js`, `courses-data.js`, `syllabus-text.js` | 웹사이트가 읽는 데이터 |
+| `데이터/build_site.py` | 배포할 때 자주 쓰인 책을 HTML에 미리 넣어 검색엔진이 읽을 수 있게 합니다. |
+| `public/` | 아이콘, 공유 이미지, `robots.txt`, `sitemap.xml` |
 | `원본/` | 강의계획서 원본 파일 |
 | `데이터/` | 책 표지, 중간 데이터, 데이터를 만드는 스크립트. 한양대 포털에서 받은 응답(`데이터/portal`)은 개인 연락처가 있어 올리지 않습니다. |
 | `Dockerfile`, `Caddyfile` | 배포 설정. 웹사이트에 필요한 파일만 공개합니다. |

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prof-sangwook-lee-course-books.up.railway.app/sitemap.xml

@@ -10,5 +10,8 @@
 	header @images Cache-Control "public, max-age=604800"
 	@pages path / *.html *.js
 	header @pages Cache-Control "no-cache"
+	# 강의계획서 원본은 사이트에서는 열리지만 검색 결과에는 나오지 않게 한다.
+	@originals path /원본/*
+	header @originals X-Robots-Tag "noindex"
 	file_server
 }
